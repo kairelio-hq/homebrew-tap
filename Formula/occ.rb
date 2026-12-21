@@ -10,23 +10,23 @@ class Occ < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kairelio-hq/occ-releases/releases/download/v0.14.0/occ-0.14.0-aarch64-apple-darwin.tar.gz"
-      sha256 "108643b066673c1c48d0f4b81b10e5b54fd82cfe73f10a4dc510fceb4ec4301e"
+      url "https://github.com/kairelio-hq/occ-releases/releases/download/v0.14.1/occ-0.14.1-aarch64-apple-darwin.tar.gz"
+      sha256 "5b0f053b2ecc620904bf1638acdec6ddb4b5a29d198934c77625f2d3999eccc8"
     end
     on_intel do
-      url "https://github.com/kairelio-hq/occ-releases/releases/download/v0.14.0/occ-0.14.0-x86_64-apple-darwin.tar.gz"
-      sha256 "82d0ae7c70ce4a88964fb774a740995a06abf69225dc6de0729b7b39b4cafa6c"
+      url "https://github.com/kairelio-hq/occ-releases/releases/download/v0.14.1/occ-0.14.1-x86_64-apple-darwin.tar.gz"
+      sha256 "7cf71601b9ece5a2f887f55c3b0249fa99d3699cb04f198d18762a334b460401"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kairelio-hq/occ-releases/releases/download/v0.14.0/occ-0.14.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "35c0bc890c72e34deee1ad1b9372108d398ce34aeae233f224c98e6c5c4374b2"
+      url "https://github.com/kairelio-hq/occ-releases/releases/download/v0.14.1/occ-0.14.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "8f18ec70616bbc2f1470d49a33a1849b404bf8ad9913280ae1878f4496754857"
     end
     on_intel do
-      url "https://github.com/kairelio-hq/occ-releases/releases/download/v0.14.0/occ-0.14.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8a677d97cdc9cc61c69fe05114d64848d4f3c522663023a1311b4c1b28a84a93"
+      url "https://github.com/kairelio-hq/occ-releases/releases/download/v0.14.1/occ-0.14.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d275a2da5caf940e3d4707893510a79a7f555619bb675424e949c997e3cce980"
     end
   end
 
